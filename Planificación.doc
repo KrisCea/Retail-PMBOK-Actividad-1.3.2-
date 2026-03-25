@@ -1,0 +1,25 @@
+. Propósito y Justificación
+• ¿Cuál es el problema de negocio que la arquitectura híbrida intenta resolver? (Latencia,
+costo, volumen de datos o cómputo).
+
+Objetivos del Proyecto y Criterios de Éxito
+• Objetivo Técnico: (Ej. Lograr inferencia local en < X ms).
+• Objetivo de Negocio: (Ej. Reducir costos de ancho de banda en un X%).
+
+ Descripción de la Solución Híbrida (Alto Nivel)
+• Componente On-Premises: [Hardware/Software local].
+• Componente Cloud: [Servicios de Nube a utilizar].
+• Pipeline de Datos: [Método de comunicación entre ambos].
+
+Riesgos Principales
+• Ej: Caída de conectividad entre el borde y la nube, incompatibilidad de versiones de Python,
+latencia de red superior a la esperada.
+
+Resumen de Cronograma de Hitos
+• Hitos técnicos clave (referenciar la presentación).
+
+Presupuesto Estimado y Recursos Necesarios
+• Herramientas (AWS, Azure, Python, SQL), datasets y hardware requerido.
+
+Autorización
+• Firma del Patrocinador y del Project Manager.
